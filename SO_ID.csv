@@ -1,1 +1,21 @@
 gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+1,Car,Car trai (15.7 6.1) luc xuat hien - dung yen,0,12,1
+2,Car,Car trai (24.0 6.1) luc xuat hien - dung yen,0,19,1
+3,Car,Car giua duong (26.8 0.3) luc xuat hien - di ra xa,0,24,1
+4,Cyclist,Cyclist trai (29.6 4.2) luc xuat hien - di ve phia xe,0,13,1
+5,Pedestrian,Pedestrian trai (20.8 8.5) luc xuat hien - di ra xa,0,18,1
+6,Pedestrian,Pedestrian trai (20.8 8.1) luc xuat hien - di ra xa,0,18,1
+7,Pedestrian,Pedestrian phai (35.9 -3.8) luc xuat hien - di ve phia xe,0,24,1
+8,Pedestrian,Pedestrian phai (36.0 -4.6) luc xuat hien - di ve phia xe,0,24,1
+9,Pedestrian,Pedestrian phai (11.8 -5.0) luc xuat hien - di ra xa,0,12,1
+10,Pedestrian,Pedestrian phai (36.0 -5.3) luc xuat hien - di ve phia xe,0,24,1
+11,Pedestrian,Pedestrian phai (11.7 -6.0) luc xuat hien - di ra xa,0,14,1
+12,Pedestrian,Pedestrian phai (11.8 -6.9) luc xuat hien - di ra xa,0,13,1
+13,Pedestrian,Pedestrian phai (11.9 -7.5) luc xuat hien - di ra xa,0,11,1
+14,Pedestrian,Pedestrian phai (11.4 -8.2) luc xuat hien - di ra xa,0,8,1
+15,Pedestrian,Pedestrian phai (19.7 -9.2) luc xuat hien - di ra xa,0,15,1
+16,Van,Van trai (39.4 3.5) luc xuat hien - di ve phia xe,2,22,1
+17,Car,Car trai (31.6 6.3) luc xuat hien - dung yen,9,24,3
+18,Pedestrian,Pedestrian phai (50.1 -5.9) luc xuat hien - di ve phia xe,15,24,4
+19,Pedestrian,Pedestrian phai (50.3 -6.8) luc xuat hien - di ve phia xe,15,23,4
+20,Car,Car trai (39.6 6.1) luc xuat hien - dung yen,18,24,5
