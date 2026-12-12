@@ -4,7 +4,7 @@
 
 - Họ tên: Nguyễn Khánh Trình
 - MSSV: 2A202603026
-- Email: ...
+- Email: 26ai.trinhnk@vinuni.edu.vn
 - STT trong nhóm (khớp `<số>.json`): 3
 - Khúc phụ trách (frame): 7–11
 - Vai trò trong nhóm: Giữ sổ ID (`SO_ID.csv`)
