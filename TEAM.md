@@ -15,7 +15,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 |   1 | Hoàng Hải Đăng | 2A202603189 | 26ai.danghh2@vinuni.edu.vn | 0–3          | Trưởng nhóm (fork repo, `TEAM.md`, chạy `ghep.py`, nộp form Phase 1) |
 |   2 | Khánh  | ...  | ...   | 3–7          | Giữ guideline (`QUYET_DINH.md`) |
 |   3 | Nguyễn Khánh Trình | 2A202603026 | 26ai.trinhnk@vinuni.edu.vn | 7–11         | Giữ sổ ID (`SO_ID.csv`) |
-|   4 | Quân   | ...  | ...   | 11–16        | QC (`KIEM_CHEO.md`) |
+|   4 | Trần Ngọc Quân | 2A202603250 | (Quân bổ sung) | 11–16        | QC (`KIEM_CHEO.md`) |
 |   5 | Phúc   | ...  | ...   | 16–24        | Kiểm hướng và kích thước + Viết báo cáo (`report/team/group_report.md`) |
 
 Frame gối: 3 (Đăng–Khánh), 7 (Khánh–Trình), 11 (Trình–Quân), 16 (Quân–Phúc).
@@ -49,7 +49,7 @@ Ví dụ: `report/team/20241234_NguyenVanAn.md`.
 - **Vai trò & phần việc cụ thể:** Giữ sổ ID: quản lý `SO_ID.csv` (gid, lớp, mô tả, frame đầu/cuối, người cấp), theo dõi `gid` qua các frame nối; nhận `gid` ở frame 7; kiểm chéo khúc của Quân.
 - **Bằng chứng:** `nop_bai/p1/goc/3.json`, `nop_bai/p2/goc/3.json`, `SO_ID.csv`.
 
-### Quân-<MSSV>
+### TranNgocQuan-2A202603250
 
 - **STT & khúc phụ trách:** 4 · frame 11–16
 - **Vai trò & phần việc cụ thể:** QC: tổ chức kiểm chéo vòng tròn, ghi biên bản `KIEM_CHEO.md` (frame, vật, vấn đề, trạng thái sửa); tua Color by → Instance kiểm chỗ nối Phase 2; nhận `gid` ở frame 11; kiểm chéo khúc của Phúc.
