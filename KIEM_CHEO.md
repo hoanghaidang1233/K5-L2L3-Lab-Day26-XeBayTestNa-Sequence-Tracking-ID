@@ -17,3 +17,9 @@
 | P1 | Đăng → Phúc | 16–24 | xe làn phải | gán Car, khác lớp (Van) | ✅ |
 | P1 | Đăng → cả nhóm | 0–11 | 2 Pedestrian lề trái (y ≈ 8,3) | cả nhóm bỏ sót frame 0–10 | ✅ |
 | P1 | Đăng → Trình | 9–11 | Car đỗ (31,6;6,3) | Trình thiếu khối | ✅ |
+| P2 | Đăng (thay Quân) → Đăng/Khánh | 3 | 16 vật ở frame gối (gid 1–16) | so `gid` hai bên: 16/16 khớp, không vật nào chỉ một bên | ✅ không lỗi |
+| P2 | Đăng (thay Quân) → Khánh/Trình | 7 | 16 vật ở frame gối (gid 1–16) | so `gid` hai bên: 16/16 khớp; gid 15 Occluded ở frame 7 cả hai bên | ✅ không lỗi |
+| P2 | Đăng (thay Quân) → Trình/Quân | 11 | 16 vật ở frame gối (gid 1–13, 15–17) | so `gid` hai bên: 16/16 khớp; gid 13 chỉ có 1 frame trong khúc Quân nên giữ `CUBOID SHAPE` có `gid` | ✅ không lỗi |
+| P2 | Đăng (thay Quân) → Quân/Phúc | 16 | 11 vật ở frame gối (gid 2, 3, 5–8, 10, 16–19) | so `gid` hai bên: 11/11 khớp; gid 1, 4, 9, 11, 12, 15 đã đặt Outside trong khúc Quân | ✅ không lỗi |
+| P2 | Đăng (thay Quân) → cả nhóm | 0–24 | 20 Track | thử tráo ID giữa các vật cách nhau < 2 m ở mọi cặp frame liên tiếp, kiểm thứ tự hàng ngang của các nhóm người đi sát nhau: không có tráo ID | ✅ không lỗi |
+| P2 | Đăng (thay Quân) → cả nhóm | 0–24 | 20 Track | mỗi Track một kích thước, một lớp; khối không Occluded đều ≥ 10 điểm LiDAR; `khac_biet_p2.csv` 0 dòng | ✅ không lỗi |
