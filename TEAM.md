@@ -12,7 +12,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | Hoàng Hải Đăng | ...  | ...   | 0–3          | Trưởng nhóm (fork repo, `TEAM.md`, chạy `ghep.py`, nộp form Phase 1) |
+|   1 | Hoàng Hải Đăng | 2A202603189 | 26ai.danghh2@vinuni.edu.vn | 0–3          | Trưởng nhóm (fork repo, `TEAM.md`, chạy `ghep.py`, nộp form Phase 1) |
 |   2 | Khánh  | ...  | ...   | 3–7          | Giữ guideline (`QUYET_DINH.md`) |
 |   3 | Trình  | ...  | ...   | 7–11         | Giữ sổ ID (`SO_ID.csv`) |
 |   4 | Quân   | ...  | ...   | 11–16        | QC (`KIEM_CHEO.md`) |
@@ -31,7 +31,7 @@ report/team/<MSSV>_<HoTen>.md
 
 Ví dụ: `report/team/20241234_NguyenVanAn.md`.
 
-### HoangHaiDang-<MSSV>
+### HoangHaiDang-2A202603189
 
 - **STT & khúc phụ trách:** 1 · frame 0–3
 - **Vai trò & phần việc cụ thể:** Trưởng nhóm: fork repo public, mời thành viên, điền `TEAM.md`; chạy `tools/ghep.py` Phase 1 và Phase 2, xử lý `khac_biet_p1.csv` / `khac_biet_p2.csv`; chạy `tools/kiem_tra.py`, commit `Phase 1`, nộp form Phase 1; cấp `gid` đầu tiên ở Phase 2; kiểm chéo khúc của Khánh.
